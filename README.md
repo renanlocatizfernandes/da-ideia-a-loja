@@ -29,4 +29,6 @@ As regras das lojas mudam. Achou algo velho ou errado? Abra um PR com o link ofi
 
 Feito por [Renan Locatiz Fernandes](https://github.com/renanlocatizfernandes), que publica apps assim, com ajuda de IA.
 
+Licença [MIT](LICENSE): pode usar, copiar e mudar.
+
 **In English:** a short Portuguese guide to shipping an AI-built app: six steps, ready prompts, checklists and costly mistakes.
